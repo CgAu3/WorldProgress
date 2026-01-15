@@ -1,0 +1,22 @@
+{
+  "command.world_progress.list_contains": "Currently Achieved World Progresses: ",
+  "command.world_progress.list_empty": "No World Progresses Achieved",
+  "command.world_progress.test_true": "World Progress %s is Completed",
+  "command.world_progress.test_false": "World Progress %s is Not Completed",
+  "command.world_progress.achieve": "Achieved World Progress: %s",
+  "command.world_progress.achieve_fail": "World Progress %s is already achieved",
+  "command.world_progress.remove": "Removed World Progress: %s",
+  "command.world_progress.remove_fail": "World Progress %s is not achieved yet",
+  "jei.world_progress.category.in_world_recipe": "In World Recipe",
+  "jei.world_progress.text.need_world_progress": "Need World Progress: ",
+  "trigger.in_world_recipe.anvilcraft.on_anvil_fall_on": "Anvil Fall On",
+  "trigger.in_world_recipe.anvillib.item_into_block": "Item Into Block",
+  "outcome.in_world_recipe.anvillib.produce_explosion": "Produce Explosion",
+  "outcome.in_world_recipe.anvilcraft.produce_heat": "Produce Heat",
+  "outcome.in_world_recipe.anvilcraft.royal_preference": "Royal Preference",
+  "outcome.in_world_recipe.anvilcraft.damage_anvil": "Damage Anvil",
+  "progress_name.world_progress.downed_ender_dragon": "Downed Ender Dragon",
+  "progress_name.world_progress.downed_wither_boss": "Downed Wither",
+  "progress_name.world_progress.downed_elder_guardian": "Downed Elder Guardian",
+  "progress_name.world_progress.downed_warden": "Downed Warden"
+}

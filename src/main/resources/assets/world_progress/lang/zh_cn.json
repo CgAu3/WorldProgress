@@ -1,0 +1,22 @@
+{
+  "command.world_progress.list_contains": "当前已完成的世界进度有：",
+  "command.world_progress.list_empty": "当前没有已完成的世界进度",
+  "command.world_progress.test_true": "世界进度 %s 已完成",
+  "command.world_progress.test_false": "世界进度 %s 未完成",
+  "command.world_progress.achieve": "达成了世界进度：%s",
+  "command.world_progress.achieve_fail": "世界进度 %s 已然达成",
+  "command.world_progress.remove": "移除了世界进度：%s",
+  "command.world_progress.remove_fail": "世界进度 %s 尚未达成",
+  "jei.world_progress.category.in_world_recipe": "世界内配方",
+  "jei.world_progress.text.need_world_progress": "需要完成世界进度：",
+  "trigger.in_world_recipe.anvilcraft.on_anvil_fall_on": "铁砧落地",
+  "trigger.in_world_recipe.anvillib.item_into_block": "物品进入方块",
+  "outcome.in_world_recipe.anvillib.produce_explosion": "产生爆炸",
+  "outcome.in_world_recipe.anvilcraft.produce_heat": "产生热量",
+  "outcome.in_world_recipe.anvilcraft.royal_preference": "带有皇家偏好",
+  "outcome.in_world_recipe.anvilcraft.damage_anvil": "损伤铁砧",
+  "progress_name.world_progress.downed_ender_dragon": "击败末影龙",
+  "progress_name.world_progress.downed_wither_boss": "击败凋灵",
+  "progress_name.world_progress.downed_elder_guardian": "击败远古守卫者",
+  "progress_name.world_progress.downed_warden": "击败监守者"
+}

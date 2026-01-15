@@ -1,0 +1,96 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "anvilcraft"
+    }
+  ],
+  "type": "anvillib:in_world_recipe",
+  "compatible": true,
+  "conflicting": [
+    {
+      "type": "anvillib:has_item_ingredient",
+      "item": {
+        "items": "anvilcraft:supercritical_nesting_shulker_box"
+      },
+      "offset": [
+        0.0,
+        -0.375,
+        0.0
+      ],
+      "range": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "type": "anvillib:has_item_ingredient",
+      "item": {
+        "count": 5,
+        "items": "minecraft:sniffer_egg"
+      },
+      "offset": [
+        0.0,
+        -0.375,
+        0.0
+      ],
+      "range": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    }
+  ],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:dragon_egg"
+  },
+  "non_conflicting": [
+    {
+      "type": "anvilcraft:has_cauldron",
+      "offset": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "type": "world_progress:complete_progress",
+      "progress_id": "world_progress:downed_ender_dragon"
+    }
+  ],
+  "outcomes": [
+    {
+      "type": "anvillib:choose_one",
+      "choices": [
+        {
+          "outcome": {
+            "type": "anvillib:spawn_item",
+            "item": "minecraft:sponge",
+            "offset": [
+              0.0,
+              -0.75,
+              0.0
+            ]
+          },
+          "weight": 0.5
+        },
+        {
+          "outcome": {
+            "type": "anvillib:spawn_item",
+            "item": "minecraft:dragon_egg",
+            "offset": [
+              0.0,
+              -0.75,
+              0.0
+            ]
+          },
+          "weight": 0.5
+        }
+      ]
+    }
+  ],
+  "priority": 5,
+  "trigger": "anvilcraft:on_anvil_fall_on"
+}
