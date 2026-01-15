@@ -1,6 +1,5 @@
 package io.github.cgau3.world_progress.integration.jei;
 
-import dev.anvilcraft.lib.init.reicpe.LibRecipeTriggers;
 import dev.anvilcraft.lib.init.reicpe.LibRecipeTypes;
 import dev.anvilcraft.lib.recipe.InWorldRecipe;
 import dev.anvilcraft.lib.recipe.component.BlockStatePredicate;
@@ -9,7 +8,6 @@ import dev.anvilcraft.lib.recipe.component.ItemIngredientPredicate;
 import dev.anvilcraft.lib.recipe.component.ItemPredicate;
 import dev.anvilcraft.lib.recipe.outcome.ChooseOneOutcome;
 import dev.anvilcraft.lib.recipe.outcome.IRecipeOutcome;
-import dev.anvilcraft.lib.recipe.outcome.ProduceExplosion;
 import dev.anvilcraft.lib.recipe.outcome.SetBlock;
 import dev.anvilcraft.lib.recipe.outcome.SpawnItem;
 import dev.anvilcraft.lib.recipe.predicate.IRecipePredicate;
@@ -320,7 +318,7 @@ public class InWorldRecipeCategory implements IRecipeCategory<RecipeHolder<InWor
 
         startX = 1;
         startY = 82;
-        int index = 0;
+        int index;
         for (index = 0; index < completedProgresses.size(); index++) {
             guiGraphics.drawString(
                 Minecraft.getInstance().font,

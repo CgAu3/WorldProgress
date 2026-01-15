@@ -1,7 +1,6 @@
 package io.github.cgau3.world_progress;
 
 import io.github.cgau3.world_progress.api.WorldProgressAPI;
-import io.github.cgau3.world_progress.core.WorldProgressData;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.entity.boss.enderdragon.EnderDragon;
